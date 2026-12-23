@@ -8,6 +8,8 @@
 
 Instead of adapting your business to a rigid CRM, you explain what you need in natural language and Nexus creates the matching modules.
 
+> **Status: prototype.** The AI engine is currently simulated with keyword detection, and data is not persisted. The Claude API and Supabase integrations are planned.
+
 ## How it works
 
 The CRM is not hardcoded: it is described by a schema.
@@ -16,15 +18,15 @@ The CRM is not hardcoded: it is described by a schema.
 | --- | --- |
 | `modules` | Contacts, deals, tasks, invoices… |
 | `fields` | The fields of each module |
-| `records` | The data, stored as JSONB |
+| `records` | The data of each module |
 | `views` | Table, kanban, calendar or list |
 | `pipelines` | The stages of each module |
 
-The full architecture is described in [docs/architecture.md](docs/architecture.md).
+The target architecture is described in [docs/architecture.md](docs/architecture.md).
 
 ## Stack
 
-Next.js · TypeScript · Tailwind CSS · shadcn/ui · Supabase · Claude API · TanStack Query · Framer Motion
+Next.js · TypeScript · Tailwind CSS · shadcn/ui · Zustand · Framer Motion
 
 ## Run locally
 
