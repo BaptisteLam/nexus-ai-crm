@@ -1,6 +1,6 @@
 # Nexus CRM
 
-**Describe your business, and AI builds your CRM.**
+**Describe your business and get a tailored CRM.**
 
 [![Nexus CRM workspace](docs/screenshot.png)](https://nexus-three-blond.vercel.app)
 
