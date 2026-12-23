@@ -1,32 +1,32 @@
 # Nexus CRM
 
-**Décrivez votre activité, l'IA construit votre CRM.**
+**Describe your business, and AI builds your CRM.**
 
-[![Espace de travail de Nexus CRM](docs/screenshot.png)](https://nexus-three-blond.vercel.app)
+[![Nexus CRM workspace](docs/screenshot.png)](https://nexus-three-blond.vercel.app)
 
-**[Voir le site en ligne](https://nexus-three-blond.vercel.app)**
+**[View the live site](https://nexus-three-blond.vercel.app)**
 
-Au lieu d'adapter son activité à un CRM figé, on explique son besoin en langage naturel et Nexus crée les modules correspondants.
+Instead of adapting your business to a rigid CRM, you explain what you need in natural language and Nexus creates the matching modules.
 
-## Le principe
+## How it works
 
-Le CRM n'est pas codé en dur : il est décrit par un schéma.
+The CRM is not hardcoded: it is described by a schema.
 
-| Élément | Rôle |
+| Element | Purpose |
 | --- | --- |
-| `modules` | Contacts, affaires, tâches, factures… |
-| `fields` | Les champs de chaque module |
-| `records` | Les données, stockées en JSONB |
-| `views` | Tableau, kanban, calendrier ou liste |
-| `pipelines` | Les étapes propres à chaque module |
+| `modules` | Contacts, deals, tasks, invoices… |
+| `fields` | The fields of each module |
+| `records` | The data, stored as JSONB |
+| `views` | Table, kanban, calendar or list |
+| `pipelines` | The stages of each module |
 
-L'architecture complète est décrite dans [docs/architecture.md](docs/architecture.md).
+The full architecture is described in [docs/architecture.md](docs/architecture.md).
 
 ## Stack
 
 Next.js · TypeScript · Tailwind CSS · shadcn/ui · Supabase · Claude API · TanStack Query · Framer Motion
 
-## Lancer en local
+## Run locally
 
 ```bash
 git clone https://github.com/BaptisteLam/nexus-ai-crm.git
